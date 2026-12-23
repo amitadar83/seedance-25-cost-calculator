@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-23T15:51:05.879Z",
+  "generated_at": "2026-12-23T21:22:58.223Z",
   "refresh_interval": 60,
   "status": "degraded",
   "currency": "USD",
@@ -32,9 +32,9 @@
   ],
   "summary": {
     "source_count": 11,
-    "ok": 4,
+    "ok": 5,
     "needs_review": 0,
-    "stale": 7,
+    "stale": 6,
     "curated_baseline": 0,
     "healthy": false
   },
@@ -45,10 +45,10 @@
       "kind": "subscription",
       "source": "https://runway.com/pricing?tool=runway",
       "status": "stale",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "accepted_at": "2026-09-04T11:26:13.798Z",
       "parser": "runway-plans-v1",
-      "hash": "sha256-82de0677554b5f3b4bfb444abf50828e73e8f2fa11c308c11c12e48396e5f14b",
+      "hash": "sha256-b2120276ae7cdf16b399173f955cd2b6bebaaa2ae05c262d7c087958ae1f7324",
       "message": "Error: Missing Runway Max plan block"
     },
     {
@@ -57,10 +57,10 @@
       "kind": "model-credit-rate",
       "source": "https://academy.runwayml.com/models-pricing",
       "status": "stale",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "accepted_at": "2026-12-15T02:05:52.341Z",
       "parser": "runway-model-table-v1",
-      "hash": "sha256-e755e282d49e275445ff47a4c33ec17fe739458ed1288797d47f70674d994fe1",
+      "hash": "sha256-aa77d10145dcbc2bd37cd6c85caab57c06eb6cdfa9dcbbb7a4ec2454514b8760",
       "message": "Error: Missing Runway 720p credit rate"
     },
     {
@@ -69,8 +69,8 @@
       "kind": "subscription",
       "source": "https://fnf-api-gw.higgsfield.ai/fnf/subscriptions/v2/plans?plan_set_key=ps_a3&with_localization=true",
       "status": "ok",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
-      "accepted_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
+      "accepted_at": "2026-12-23T21:22:58.223Z",
       "parser": "higgsfield-plan-api-v1",
       "hash": "sha256-7e97debc31e1cae1079d53a752d19606a30aa39e3b49371d0671b48925150941",
       "message": "Latest official-source values parsed, validated, and accepted."
@@ -93,10 +93,10 @@
       "kind": "api",
       "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
       "status": "ok",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
-      "accepted_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
+      "accepted_at": "2026-12-23T21:22:58.223Z",
       "parser": "fal-endpoint-pricing-v1",
-      "hash": "sha256-31fe6ee7ede028f1850b1ad499f5156953b9776b78b04d8c4e635e9a0eaf1070",
+      "hash": "sha256-ec1fefdb5caa3d11910eab6c54b111c4fb516de7cbe329d3a39e70fbe830b64b",
       "message": "Latest official-source values parsed, validated, and accepted."
     },
     {
@@ -105,10 +105,10 @@
       "kind": "api",
       "source": "https://replicate.com/bytedance/seedance-2.5",
       "status": "ok",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
-      "accepted_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
+      "accepted_at": "2026-12-23T21:22:58.223Z",
       "parser": "replicate-model-tiers-v1",
-      "hash": "sha256-1473bc77366f57fa6739ebbdeb75c5a573e7cb0e98c59401522ae5a2a4cea571",
+      "hash": "sha256-f357b49c2b9f135ed99e1633c26a0b7d5dee7c5b05a3922fd149e220b0e65b64",
       "message": "Latest official-source values parsed, validated, and accepted."
     },
     {
@@ -117,10 +117,10 @@
       "kind": "api",
       "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
       "status": "stale",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "accepted_at": "2026-08-24T05:56:37.161Z",
       "parser": "wavespeed-model-table-v1",
-      "hash": "sha256-d8ef7a02fba6ebfc80f00e66f4873d57ce2fe318b19810b59fb63d36915c5aa3",
+      "hash": "sha256-2f4cb93d7d30275ddf6072d85b7da010ed8f9221b5375b8b23ff55a5e42eecbe",
       "message": "Error: WaveSpeed five-second price table is absent"
     },
     {
@@ -140,12 +140,12 @@
       "name": "Kie.ai",
       "kind": "api",
       "source": "https://kie.ai/seedance-2-5",
-      "status": "stale",
-      "fetched_at": "2026-12-22T19:25:58.031Z",
-      "accepted_at": "2026-12-22T19:25:58.031Z",
+      "status": "ok",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
+      "accepted_at": "2026-12-23T21:22:58.223Z",
       "parser": "kie-pricing-description-v1",
-      "hash": "sha256-b2fa7f9eb367ee2b11990cb731df7d9849294646fa5ce7464be1372862a1f1f4",
-      "message": "Error: HTTP 403 from https://kie.ai/seedance-2-5"
+      "hash": "sha256-1b5602d36307be36477eebfee03303f2f2c02b6868cf83cc6bf73734906ecfd7",
+      "message": "Latest official-source values parsed, validated, and accepted."
     },
     {
       "id": "runware-seedance-2-5",
@@ -153,10 +153,10 @@
       "kind": "api",
       "source": "https://runware.ai/pricing",
       "status": "stale",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "accepted_at": "2026-09-01T11:45:49.198Z",
       "parser": "runware-pricing-catalog-v1",
-      "hash": "sha256-76788272e312325af291c0bf5b6f3d325637446dab7620ccc878f9cd186da530",
+      "hash": "sha256-fc54ee69ab94bf28ab9114c12ce3eb98f66ce1dd7e1011938440d0388166b0eb",
       "message": "Error: Runware Seedance 2.5 catalog entry is absent"
     },
     {
@@ -165,10 +165,10 @@
       "kind": "api",
       "source": "https://www.atlascloud.ai/models/bytedance/seedance-2.5/text-to-video",
       "status": "ok",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
-      "accepted_at": "2026-12-23T15:51:05.879Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
+      "accepted_at": "2026-12-23T21:22:58.223Z",
       "parser": "atlas-model-default-v1",
-      "hash": "sha256-0cb9097afb03e0758b2263a01ba33fb83e926cb295d730b3a29938eaacfaa9e4",
+      "hash": "sha256-915343e8aca8b885b8724689127c13105ccb869741e9492dc172ef577f4d01dc",
       "message": "Latest official-source values parsed, validated, and accepted."
     }
   ],
@@ -317,7 +317,7 @@
             "renewal_monthly_usd": 119.99
           }
         },
-        "accepted_at": "2026-12-23T15:51:05.879Z",
+        "accepted_at": "2026-12-23T21:22:58.223Z",
         "source_status": "ok"
       },
       "ltx": {
@@ -369,7 +369,7 @@
           "720p": 0.473
         },
         "source_status": "ok",
-        "accepted_at": "2026-12-23T15:51:05.879Z"
+        "accepted_at": "2026-12-23T21:22:58.223Z"
       },
       "replicate": {
         "model": "Seedance 2.5",
@@ -405,7 +405,7 @@
           "720p": 0.2312
         },
         "source_status": "ok",
-        "accepted_at": "2026-12-23T15:51:05.879Z"
+        "accepted_at": "2026-12-23T21:22:58.223Z"
       },
       "wavespeed": {
         "model": "Seedance 2.5",
@@ -497,8 +497,8 @@
           "480p": 0.14,
           "720p": 0.315
         },
-        "source_status": "stale",
-        "accepted_at": "2026-12-22T19:25:58.031Z"
+        "source_status": "ok",
+        "accepted_at": "2026-12-23T21:22:58.223Z"
       },
       "runware": {
         "model": "Seedance 2.5",
@@ -546,7 +546,7 @@
         },
         "rates_per_second": {},
         "source_status": "ok",
-        "accepted_at": "2026-12-23T15:51:05.879Z"
+        "accepted_at": "2026-12-23T21:22:58.223Z"
       }
     }
   },
@@ -558,11 +558,11 @@
       "source": "https://runway.com/pricing?tool=runway",
       "supporting_sources": [],
       "parser": "runway-plans-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "stale",
       "http_status": 200,
-      "raw_sha256": "sha256-82de0677554b5f3b4bfb444abf50828e73e8f2fa11c308c11c12e48396e5f14b",
+      "raw_sha256": "sha256-b2120276ae7cdf16b399173f955cd2b6bebaaa2ae05c262d7c087958ae1f7324",
       "changed_at": "2026-08-14T06:46:08.468Z",
       "values": {
         "currency": "USD",
@@ -625,11 +625,11 @@
       "source": "https://academy.runwayml.com/models-pricing",
       "supporting_sources": [],
       "parser": "runway-model-table-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "stale",
       "http_status": 200,
-      "raw_sha256": "sha256-e755e282d49e275445ff47a4c33ec17fe739458ed1288797d47f70674d994fe1",
+      "raw_sha256": "sha256-aa77d10145dcbc2bd37cd6c85caab57c06eb6cdfa9dcbbb7a4ec2454514b8760",
       "changed_at": "2026-11-16T22:15:59.789Z",
       "values": {
         "model": "Seedance 2.5",
@@ -680,8 +680,8 @@
       "source": "https://fnf-api-gw.higgsfield.ai/fnf/subscriptions/v2/plans?plan_set_key=ps_a3&with_localization=true",
       "supporting_sources": [],
       "parser": "higgsfield-plan-api-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "ok",
       "http_status": 200,
       "raw_sha256": "sha256-7e97debc31e1cae1079d53a752d19606a30aa39e3b49371d0671b48925150941",
@@ -779,7 +779,7 @@
         }
       },
       "last_good": {
-        "accepted_at": "2026-12-23T15:51:05.879Z",
+        "accepted_at": "2026-12-23T21:22:58.223Z",
         "raw_sha256": "sha256-7e97debc31e1cae1079d53a752d19606a30aa39e3b49371d0671b48925150941",
         "values": {
           "currency": "USD",
@@ -884,7 +884,7 @@
       "source": "https://website.ltx.studio/studio/pricing",
       "supporting_sources": [],
       "parser": "ltx-webflow-plans-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
       "fetched_at": "2026-11-02T06:21:31.073Z",
       "status": "stale",
       "http_status": 200,
@@ -949,11 +949,11 @@
       "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
       "supporting_sources": [],
       "parser": "fal-endpoint-pricing-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "ok",
       "http_status": 200,
-      "raw_sha256": "sha256-31fe6ee7ede028f1850b1ad499f5156953b9776b78b04d8c4e635e9a0eaf1070",
+      "raw_sha256": "sha256-ec1fefdb5caa3d11910eab6c54b111c4fb516de7cbe329d3a39e70fbe830b64b",
       "changed_at": "2026-10-21T01:40:29.671Z",
       "values": {
         "model": "Seedance 2.5",
@@ -974,8 +974,8 @@
         "pricing_basis": "approximate standard 16:9 output; native audio included"
       },
       "last_good": {
-        "accepted_at": "2026-12-23T15:51:05.879Z",
-        "raw_sha256": "sha256-31fe6ee7ede028f1850b1ad499f5156953b9776b78b04d8c4e635e9a0eaf1070",
+        "accepted_at": "2026-12-23T21:22:58.223Z",
+        "raw_sha256": "sha256-ec1fefdb5caa3d11910eab6c54b111c4fb516de7cbe329d3a39e70fbe830b64b",
         "values": {
           "model": "Seedance 2.5",
           "availability": "live",
@@ -1005,11 +1005,11 @@
       "source": "https://replicate.com/bytedance/seedance-2.5",
       "supporting_sources": [],
       "parser": "replicate-model-tiers-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "ok",
       "http_status": 200,
-      "raw_sha256": "sha256-1473bc77366f57fa6739ebbdeb75c5a573e7cb0e98c59401522ae5a2a4cea571",
+      "raw_sha256": "sha256-f357b49c2b9f135ed99e1633c26a0b7d5dee7c5b05a3922fd149e220b0e65b64",
       "changed_at": "2026-08-13T13:30:00.000Z",
       "values": {
         "model": "Seedance 2.5",
@@ -1038,8 +1038,8 @@
         }
       },
       "last_good": {
-        "accepted_at": "2026-12-23T15:51:05.879Z",
-        "raw_sha256": "sha256-1473bc77366f57fa6739ebbdeb75c5a573e7cb0e98c59401522ae5a2a4cea571",
+        "accepted_at": "2026-12-23T21:22:58.223Z",
+        "raw_sha256": "sha256-f357b49c2b9f135ed99e1633c26a0b7d5dee7c5b05a3922fd149e220b0e65b64",
         "values": {
           "model": "Seedance 2.5",
           "availability": "live",
@@ -1077,11 +1077,11 @@
       "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
       "supporting_sources": [],
       "parser": "wavespeed-model-table-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "stale",
       "http_status": 200,
-      "raw_sha256": "sha256-d8ef7a02fba6ebfc80f00e66f4873d57ce2fe318b19810b59fb63d36915c5aa3",
+      "raw_sha256": "sha256-2f4cb93d7d30275ddf6072d85b7da010ed8f9221b5375b8b23ff55a5e42eecbe",
       "changed_at": "2026-08-13T13:30:00.000Z",
       "values": {
         "model": "Seedance 2.5",
@@ -1134,7 +1134,7 @@
       "source": "https://app.piapi.ai/docs/seedance-api/seedance-25",
       "supporting_sources": [],
       "parser": "piapi-live-docs-table-v2",
-      "checked_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
       "fetched_at": "2026-11-07T16:53:09.405Z",
       "status": "stale",
       "http_status": 200,
@@ -1191,11 +1191,11 @@
       "source": "https://kie.ai/seedance-2-5",
       "supporting_sources": [],
       "parser": "kie-pricing-description-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-22T19:25:58.031Z",
-      "status": "stale",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
+      "status": "ok",
       "http_status": 200,
-      "raw_sha256": "sha256-b2fa7f9eb367ee2b11990cb731df7d9849294646fa5ce7464be1372862a1f1f4",
+      "raw_sha256": "sha256-1b5602d36307be36477eebfee03303f2f2c02b6868cf83cc6bf73734906ecfd7",
       "changed_at": "2026-08-13T13:48:22.523Z",
       "values": {
         "model": "Seedance 2.5",
@@ -1229,8 +1229,8 @@
         }
       },
       "last_good": {
-        "accepted_at": "2026-12-22T19:25:58.031Z",
-        "raw_sha256": "sha256-b2fa7f9eb367ee2b11990cb731df7d9849294646fa5ce7464be1372862a1f1f4",
+        "accepted_at": "2026-12-23T21:22:58.223Z",
+        "raw_sha256": "sha256-1b5602d36307be36477eebfee03303f2f2c02b6868cf83cc6bf73734906ecfd7",
         "values": {
           "model": "Seedance 2.5",
           "availability": "live",
@@ -1264,12 +1264,7 @@
         }
       },
       "candidate": null,
-      "issues": [
-        {
-          "type": "fetch_error",
-          "message": "Error: HTTP 403 from https://kie.ai/seedance-2-5"
-        }
-      ]
+      "issues": []
     },
     "runware-seedance-2-5": {
       "id": "runware-seedance-2-5",
@@ -1278,11 +1273,11 @@
       "source": "https://runware.ai/pricing",
       "supporting_sources": [],
       "parser": "runware-pricing-catalog-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "stale",
       "http_status": 200,
-      "raw_sha256": "sha256-76788272e312325af291c0bf5b6f3d325637446dab7620ccc878f9cd186da530",
+      "raw_sha256": "sha256-fc54ee69ab94bf28ab9114c12ce3eb98f66ce1dd7e1011938440d0388166b0eb",
       "changed_at": "2026-08-13T13:30:00.000Z",
       "values": {
         "model": "Seedance 2.5",
@@ -1337,14 +1332,14 @@
         "https://static.atlascloud.ai/model/schema/bytedance-seedance-2.5-text-to-video.json"
       ],
       "parser": "atlas-model-default-v1",
-      "checked_at": "2026-12-23T15:51:05.879Z",
-      "fetched_at": "2026-12-23T15:51:05.879Z",
+      "checked_at": "2026-12-23T21:22:58.223Z",
+      "fetched_at": "2026-12-23T21:22:58.223Z",
       "status": "ok",
       "http_status": {
         "https://www.atlascloud.ai/models/bytedance/seedance-2.5/text-to-video": 200,
         "https://static.atlascloud.ai/model/schema/bytedance-seedance-2.5-text-to-video.json": 200
       },
-      "raw_sha256": "sha256-0cb9097afb03e0758b2263a01ba33fb83e926cb295d730b3a29938eaacfaa9e4",
+      "raw_sha256": "sha256-915343e8aca8b885b8724689127c13105ccb869741e9492dc172ef577f4d01dc",
       "changed_at": "2026-12-13T14:33:33.698Z",
       "values": {
         "model": "Seedance 2.5",
@@ -1363,8 +1358,8 @@
         "pricing_basis": "official page price at the official schema's default 5s / 720p configuration"
       },
       "last_good": {
-        "accepted_at": "2026-12-23T15:51:05.879Z",
-        "raw_sha256": "sha256-0cb9097afb03e0758b2263a01ba33fb83e926cb295d730b3a29938eaacfaa9e4",
+        "accepted_at": "2026-12-23T21:22:58.223Z",
+        "raw_sha256": "sha256-915343e8aca8b885b8724689127c13105ccb869741e9492dc172ef577f4d01dc",
         "values": {
           "model": "Seedance 2.5",
           "availability": "live",
